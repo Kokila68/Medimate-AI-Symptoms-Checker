@@ -1,0 +1,129 @@
+Create a complete full-stack web application called **“Medimate – AI Symptoms Checker and Medicine Reminder System”** using **Python Flask, HTML, CSS, JavaScript, and SQLite**.
+
+The project should include the following modules and pages.
+
+1. **User Authentication System**
+
+* Create Login and Registration pages.
+* Users should register with:
+
+  * Name
+  * Email
+  * Password
+  * Age
+  * Gender
+* Store user accounts in SQLite database.
+* Implement secure login and logout using Flask sessions.
+* After login, redirect users to a dashboard.
+
+2. **Patient Profile / Patient Details**
+
+* Each logged-in user should have a patient profile page.
+* The page should allow viewing and editing details such as:
+
+  * Name
+  * Age
+  * Gender
+  * Blood group
+  * Height
+  * Weight
+  * Allergies
+  * Medical conditions
+* Store this information in the database.
+
+3. **AI Symptoms Checker**
+
+* Create a page where users can type symptoms like fever, headache, cough, nausea, stomach pain.
+* The backend should analyze symptoms using a simple rule-based or machine learning approach.
+* Display:
+
+  * Possible illness
+  * Suggested care
+  * Warning to consult a doctor.
+* Include a disclaimer that it is not a medical diagnosis.
+
+4. **Medicine Reminder System**
+
+* Logged-in users can add medicines with:
+
+  * Medicine name
+  * Dosage
+  * Time
+  * Notes
+* Store reminders in SQLite database.
+* Display reminders in a table.
+* Allow deleting reminders.
+
+5. **Health Blog Page**
+
+* Create a blog section with multiple health articles.
+* Include sample blog posts such as:
+
+  * “10 Tips for Maintaining Good Health”
+  * “How to Prevent Common Cold”
+  * “Importance of Drinking Water”
+  * “Healthy Eating Habits”
+* Display blog posts in cards.
+* Clicking a blog should open the full article.
+
+6. **Dashboard**
+   After login, users see a dashboard showing:
+
+* Patient profile summary
+* Upcoming medicine reminders
+* Quick access to symptom checker
+* Health tips section
+
+7. **Frontend Design**
+
+* Use clean healthcare themed UI.
+* Navigation menu:
+
+  * Home
+  * Dashboard
+  * Symptoms Checker
+  * Medicine Reminder
+  * Blog
+  * Profile
+  * Logout
+* Responsive layout using CSS.
+
+8. **Project Folder Structure**
+
+medimate/
+app.py
+database.db
+
+templates/
+index.html
+login.html
+register.html
+dashboard.html
+symptom_checker.html
+reminder.html
+profile.html
+blog.html
+blog_post.html
+
+static/
+style.css
+script.js
+
+9. **Backend Requirements**
+
+* Use Flask routes for all pages.
+* Use SQLite database with tables:
+
+  * users
+  * patient_profiles
+  * reminders
+  * blogs
+* Add comments explaining each section.
+
+10. **Extra Enhancements**
+
+* Health tips section on home page
+* Emergency doctor message if severe symptoms are entered
+* Input validation for forms
+
+The project should run directly in Replit when clicking **Run**, and all pages should be connected with navigation.

@@ -4,6 +4,28 @@
 
 pnpm workspace monorepo using TypeScript. Each package manages its own dependencies.
 
+## Application: Medimate – AI Symptoms Checker and Medicine Reminder System
+
+A full-stack healthcare web app with the following features:
+- User authentication (register/login/logout with sessions)
+- Patient profile management (blood group, height, weight, allergies, medical conditions)
+- AI Symptoms Checker (rule-based analysis with severity levels and emergency detection)
+- Medicine Reminder System (add/delete reminders with time, dosage, notes)
+- Health Blog (6 articles seeded, with full content)
+- Dashboard with profile summary and upcoming reminders
+
+### Frontend (artifacts/medimate)
+- React + Vite, Tailwind CSS, Shadcn UI
+- Healthcare-themed design (blues/greens)
+- React Query for data fetching
+- Wouter for routing
+- Protected routes requiring authentication
+
+### Backend (artifacts/api-server)
+- Express 5 with express-session for auth
+- bcryptjs for password hashing
+- All routes under /api prefix
+
 ## Stack
 
 - **Monorepo tool**: pnpm workspaces

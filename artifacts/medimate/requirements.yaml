@@ -1,0 +1,20 @@
+packages:
+  "framer-motion": "For smooth page transitions and beautiful staggered entry animations"
+  "react-hook-form": "For robust form state management and validation"
+  "@hookform/resolvers": "To integrate Zod schemas with react-hook-form"
+  "date-fns": "For elegant date and time formatting on reminders and blogs"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility to safely merge Tailwind CSS classes"
+
+images:
+  - path: "artifacts/medimate/public/images/hero-doctor.png"
+    description: "A clean, modern, trusting 3D illustration of a friendly doctor or healthcare AI assistant with a glowing holographic medical cross, soft teal and blue lighting, clean white background, high quality, minimal"
+    aspect_ratio: "16:9"
+  - path: "artifacts/medimate/public/images/abstract-health.png"
+    description: "Abstract soft gradient background in calming teal, mint green, and sky blue with subtle glowing spheres representing health data, clean modern medical tech aesthetic"
+    aspect_ratio: "16:9"
+
+notes:
+  - Using generated Orval hooks from @workspace/api-client-react
+  - Auth flow relies on /api/auth/me query returning 401 when unauthenticated
+  - Symptoms checker needs clear visual distinction for "emergency" results
